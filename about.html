@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!--Para maconnect ang HTML sa CSS-->
+    <link rel="stylesheet" href="styles.css">
+
+    <!--Para magamit ang imported na Google Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+
+    <!--Title o Tab name ng website-->
+    <title>About</title>
+
+</head>
+
+<body>
+
+    <!-- UL o Undordered List ay ginamit para makapag lista ng mga pages sa Navigation Bar 
+    na bulleted form imbis na numbered form -->
+    <ul class="nav">
+        <!--LI o list item ay ginamit para makapag lagay ng mga item sa NavBar
+        ginamit ko ang anchored tag para madirect ko ang mga text papunta sa angkop na page kapag pinindot.
+        Ang href ay ang pinaglalagyan ng link o file na pupuntahan kapag pinindot-->
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+
+    <!--Ang block of code na ito ay para mailagay ko ang picture and ang description ko about sa aking sarili-->
+    <section class="about">
+        
+        <!--Gumamit ako ng img para maipakita ang picture ko sa about. 
+        Nilagyan ko ng src upang makapili ng source image sa folder-->
+        <img src="Hero.jpg" alt="Picture" class="hero-img">
+
+        <!--Ang p o paragraph class ay container ng description ko tungkol sa aking sarili-->
+        <p class="text-about">
+        I'm a second-year IT student who loves creating websites and programming, turning ideas into functional creations. 
+        Solving problems and building from scratch is incredibly fulfilling and inspires me to keep learning and improving.
+        I believe in the motto of life-long learning, embracing every opportunity to grow and adapt in this ever-evolving field. 
+        I'm also passionate about gaming and tech, as they spark my curiosity and bring me joy, making life more exciting and meaningful.
+        </p>
+    </section>
+</body>
+</html>

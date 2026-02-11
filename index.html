@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Para maconnect ang HTML sa CSS-->
+    <link rel="stylesheet" href="styles.css">
+
+    <!--Para magamit ang imported na Google Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+
+    <!--Title o Tab name ng website-->
+    <title>Home</title>
+    
+</head>
+
+<body>
+  <!-- UL o Undordered List ay ginamit para makapag lista ng mga pages sa Navigation Bar 
+    na bulleted form imbis na numbered form -->
+    <ul class="nav">
+        <!--LI o list item ay ginamit para makapag lagay ng mga item sa NavBar
+        ginamit ko ang anchored tag para madirect ko ang mga text papunta sa angkop na page kapag pinindot.
+        Ang href ay ang pinaglalagyan ng link o file na pupuntahan kapag pinindot-->
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+
+    <!--Ang block of code na ito ay para makapag lagay ako ng section na "hero section" kung saan ito ang magiging -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1 class="hero-name">PAOLO ALMENDRA</h1>
+            <!--ang h1 at anchored tag na ito ay naka konekta sa about page-->
+            <h1 class="hero-desc"><a href="about.html">An aspiring programmer and tech enthusiast, click to learn more about me!</a></h1>
+        </div>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+
+/* Para maalis yung default margin ng page para walang extra space sa gilid
+Naglagay ng background image (bg.jpg) at no-repeat para hindi maulit yung background image
+Ginawa kong ang overflow-x at overflow-y na hidden para hindi magkaroon ng scroll bar */
+body{
+    margin: 0;
+    background-image: url(bg.jpg);
+    background-repeat: no-repeat;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+/*Ito ang lalagyan (container) ng buong navigation bar. Gumamit ako ng list-style para matanggal ang bullet style ng unordered list
+Ang style ng navigation bar na ito ay pare-pareho at ginagamit sa lahat ng HTML pages*/
+.nav{
+    height: 75px;
+    width: 100%;
+    color: white;
+    background-color: transparent;
+    list-style: none;
+    margin: 0;
+}
+/*Ito yung mismong mga text ng klase na makikita sa navigation bar. Gumamit ako ng Google Font para mas gumanda at 
+mas maayos tingnan ang font style, ng display para maihanay sila nang horizontal, at ng padding para may tamang 
+space sa pagitan ng bawat text.*/
+.nav li{
+    display: inline-flex;
+    padding: 1.5% 1% 0 2% ;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+}
+/*Ang silbi nito ay alisin ang default na style ng isang link na kulay asul at gawing puti, 
+at text-decoration: wala para sa underline ng default na style sa link*/
+.nav li a:link{
+    color: white;
+    text-decoration: none;
+}
+/*Ang silbi nito ay para alisin ang visited style ng isang link na kulay violet at gawing puti, 
+ang text-decoration: wala para sa underline ng default na style sa link*/
+.nav li a:visited{
+    color: white;
+    text-decoration: none;
+}
+/*Ang hover na ito ay para maglagay ng design para kapag nag hover ang user sa text ay magiging kulay gray ang text*/
+.nav li a:hover{
+    color: gray;
+}
+
+
+/*Ito ay para sa hero page ng home page*/
+.hero{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+
+/* ang text-align:center ay para gumitna ang mismong text sa hero page
+Ang line-height ay para magkaroon ng size ang container ng text */
+.hero-text{
+    text-align: center;
+    line-height: 250px;
+}
+/* Ito ang pinaka text, yung pangalan sa hero section.
+Gumamit ako ng Google Font para mas gumanda at mas maayos tingnan ang font style*/
+.hero-name{
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15rem;
+  color: #fafafa;
+}
+.hero-desc{
+    position: absolute;
+    margin-left: 27%;
+    margin-top: -15%;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+}
+/*Ang silbi nito ay alisin ang default na style ng isang link na kulay asul at gawing puti, 
+at text-decoration: wala para sa salungguhit sa default na istilo ng link*/
+.hero-desc a:link{
+      color: #fafafa;
+      text-decoration: none;
+}
+/*Ang silbi nito ay para alisin ang visited style ng isang link na kulay violet at gawing puti, 
+ang text-decoration: wala para sa underline ng default na style sa link*/
+.hero-desc a:visited{
+      color: #fafafa;
+      text-decoration: none;
+}
+/*Ang hover na ito ay para maglagay ng design para kapag nag hover ang user sa text ay magiging kulay gray ang text*/
+.hero-desc a:hover{
+    color: gray;
+}
+
+
+/* Ito ang image sa about section.
+ginamit ko ang absolute position para maiayos ang pwesto nito
+May border-radius na 10px para medyo rounded ang corners ng image */
+.hero-img{
+    position: absolute;
+    margin-left: 60%;
+    margin-top: 3%;
+    border-radius: 10px;
+}
+
+/* Ito ang text sa About section.
+May specific width para hindi sobrang haba ang linya
+Justified ang alignment para pantay ang gilid ng paragraph
+Parehong font style para consistent ang design at kulay na halos puti */
+.text-about{
+    position: absolute;
+    width: 50%;
+    height: auto;
+    margin-left: 70px;
+    margin-top: 12%;
+    text-align: justify;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 2rem;
+    color: #fafafa;
+}
+
+/* Ito ang container ng gallery
+May padding para may space sa paligid
+Ang grid layout para magkaron ng tatlong column para madisplay nang ayos ang images */
+.gallery-container{
+    padding:50px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+/* Ito ang style ng mga images sa gallery
+May fixed width na 600px at automatic ang height para hindi ma-distort ang image */
+.gallery img{
+    padding-left: 10px;
+    width: 600px;
+    height: auto;
+}
+
+/* Ito ang container ng text na naka-overlay sa image
+ang absolute position at negative margin ay para mapwesto ito sa image
+Sakto ang height at width para tumapat sa laki ng image
+naka align yung content at justify item sa gitna para yung text sa loob non ay nakagitna */
+.text-wrap{
+      position: absolute;
+      margin-top: -590px;
+    height: 600px;
+    width: 610px;
+    align-content: center;
+    justify-items: center;
+}
+/* Ito ang text na nakatago sa ibabaw ng image
+Naka-set ang opacity sa 0 para hindi muna makita
+Parehong font style para consistent ang design */
+.text{
+    color: white;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    opacity: 0;
+}
+/* Kapag nag-hover ang user sa image area, lalabas yung text
+Magiging visible ito (opacity 100), lalaki ang font size,
+at may smooth transition na 1 second para may animation effect. */
+.text-wrap:hover .text{
+opacity: 1;
+font-size: 3rem;
+transition: 1s;
+}
+
+
